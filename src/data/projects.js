@@ -69,13 +69,11 @@ const projects = [
     summary:
       "A social platform for outdoor enthusiasts with trails, posts, chat, and SOS features.",
     images: [o1, o2, o3, o4, o5, o6, o7, o8, o9, o10, o11],
-    tags: ["React Native", "Django", "Firebase"],
+    tags: ["React Native", "Django", "Websockets", "Postgres", "React" ],
     year: 2025,
-    stack: ["React Native", "Django REST", "PostgreSQL", "Firebase"],
+    stack: ["React Native", "Django REST", "PostgreSQL", "React" ,"Websockets", "Redis"],
     body: `
-      Outspire connects hikers and adventurers. Features include trail creation,
-      post sharing, real-time chat, SOS alerts, notifications, and premium membership.
-      Built as a full-stack mobile app with React Native and Django.
+      Outspire connects hikers and adventurers. Features include trail creation, post sharing, real-time chat, SOS alerts, notifications, and premium membership. Built as a full-stack mobile app with React Native and Django.
     `,
     links: {
       demo: "",
@@ -87,13 +85,11 @@ const projects = [
     title: "Audee Home Appliances",
     summary: "An ecommerce platform for electronic and home appliances.",
     images: [a1, a2, a3],
-    tags: ["React", "Ecommerce", "Payments"],
+    tags: [ "Ecommerce", "Content Management System"],
     year: 2024,
-    stack: ["React", "Node.js", "MongoDB", "Stripe"],
+    stack: ["Next JS", "Django", "MySQL", "cPanel", "SCRUM"],
     body: `
-      An ecommerce website to browse, filter, and purchase appliances.
-      Features include product catalog, cart, payments, and order tracking.
-    `,
+    An ecommerce website to browse, filter, and view appliances. Also a content management system where the admin can change all the content that is show in the website.`,
     links: {
       demo: "https://audeehome.com",
       code: "",
@@ -123,10 +119,9 @@ const projects = [
     images: [p1, p2, p3, p4, p5, p6, p7, p8],
     tags: ["Ecommerce", "Books"],
     year: 2023,
-    stack: ["ASP.NET Core", "SQL Server", "React"],
+    stack: ["ASP.NET Core", "PostgresSQL", "React", "Prototype Model" ],
     body: `
-      A full-stack bookstore project with user authentication, product catalog,
-      cart, checkout, and admin dashboard for inventory management.
+      A full-stack bookstore project with user authentication, product catalog, cart, checkout,  admin and staff dashboard for inventory management.
     `,
     links: {
       demo: "",
@@ -140,7 +135,7 @@ const projects = [
     images: [f1,f2,f3,f4,f5], // add local images when ready
     tags: ["Blazor", "Finance"],
     year: 2025,
-    stack: [".NET MAUI Blazor", "C#", "SQLite"],
+    stack: [".NET MAUI Blazor", "C#", "SQLite", "SCRUM"],
     body: `
       A cross-platform Blazor hybrid app to manage inflows, outflows, debts,
       and generate insights with tag filtering and reports.
@@ -189,9 +184,9 @@ const projects = [
     title: "Task Management System",
     summary: "A kanban-style system for organizing tasks with drag-and-drop.",
     images: [tsk1, tsk2, tsk3, tsk4, tsk5, tsk6],
-    tags: ["Tasks", "DragDrop"],
+    tags: ["Tasks", "WinForms"],
     year: 2025,
-    stack: ["React", "Firebase", "React DnD"],
+    stack: ["Windows Forms", "Database", "Normalization", "Oracle", "SQL Developer", "SQL Modeller"],
     body: `
       A full task management app where users can create boards, add tasks,
       and move them between columns with drag-and-drop functionality.
@@ -208,7 +203,7 @@ const projects = [
     images: [e1, e2],
     tags: ["Travel", "Booking"],
     year: 2024,
-    stack: ["Next.js", "Tailwind", "MongoDB"],
+    stack: ["React", "Tailwind", "Django", "HTML"],
     body: `
       A web platform to browse European travel packages, book trips, and manage 
       itineraries with integrated payment options.
@@ -225,7 +220,7 @@ const projects = [
     images: [t1, t2],
     tags: ["Corporate", "Website"],
     year: 2023,
-    stack: ["React", "Tailwind", "Vercel"],
+    stack: ["React", "Tailwind", "cPanel"],
     body: `
       Designed and developed the official site for Tanvi Tech. Includes company 
       profile, services, and contact pages with a modern, responsive design.

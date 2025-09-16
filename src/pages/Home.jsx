@@ -162,13 +162,18 @@ export default function Home() {
           </p>
 
           <p className="mt-6 leading-7" style={{ color: PALETTE.ink }}>
-            I’m a frontend engineer focused on building performant, accessible,
-            and beautiful interfaces. I enjoy working with React, TypeScript,
-            and Tailwind, and I care about clean UX and micro-interactions.
+            I am a passionate software developer with hands-on experience in
+            building full-stack web and mobile applications. My expertise spans
+            Python (Django), React, React Native, and data-driven solutions, and
+            I enjoy creating projects that are both user-friendly and impactful.
+            I have also worked on machine learning models and content management
+            systems during academic and internship projects. Beyond coding, I
+            value continuous learning, collaboration, and solving real-world
+            problems through technology.
           </p>
 
           <div className="mt-6">
-            <Link
+            {/* <Link
               to="/about"
               className="rounded-xl px-4 py-2 text-sm font-medium shadow-sm transition active:translate-y-px"
               style={{
@@ -178,7 +183,7 @@ export default function Home() {
               }}
             >
               Read More →
-            </Link>
+            </Link> */}
           </div>
         </div>
       </section>

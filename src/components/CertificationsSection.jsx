@@ -176,17 +176,8 @@ export default function CertificationsSection({
       style={{ background: palette.white }}
     >
       <div className="mx-auto max-w-6xl px-4">
-        <h2 className="text-2xl font-semibold" style={{ color: palette.navy }}>
-          {title}
-        </h2>
-        {subtitle ? (
-          <p className="mt-1 text-sm" style={{ color: palette.ink }}>
-            {subtitle}
-          </p>
-        ) : null}
-
         <div
-          className="relative mt-6"
+          className="relative mt-1"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >

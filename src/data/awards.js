@@ -16,12 +16,12 @@ export const awards = [
     link: "" // verification or announcement URL (optional)
   },
   {
-    id: "kuhakfest-participant",
+    id: "kuhackfest-participant",
     category: "achievement",
-    title: "KUHakFest — Participant",
+    title: "KUHackFest — Participant",
     issuer: "Kathmandu University",
     date: "Nov 2024", // e.g., "2024"
-    description: "Participated in KUHakFest hackathon.",
+    description: "Participated in KUHackFest hackathon.",
     image: ku,
     link: "" // project/portfolio or event page (optional)
   }
